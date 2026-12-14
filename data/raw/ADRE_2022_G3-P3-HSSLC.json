@@ -1318,7 +1318,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q043",
@@ -1501,7 +1503,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q048",
@@ -1674,7 +1678,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q053",
@@ -1753,7 +1759,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q055",
@@ -2074,7 +2082,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q065",
@@ -2107,7 +2117,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q066",
@@ -2140,7 +2152,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q067",
@@ -2173,7 +2187,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q068",
@@ -2206,7 +2222,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q069",
@@ -2239,7 +2257,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q070",
@@ -2272,7 +2292,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q071",
@@ -3110,7 +3132,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q097",
@@ -3182,7 +3206,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q099",
@@ -3225,7 +3251,9 @@
   "visual_types": [
    "image",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q100",
@@ -3272,6 +3300,8 @@
    "image",
    "option_images",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  }
 ]

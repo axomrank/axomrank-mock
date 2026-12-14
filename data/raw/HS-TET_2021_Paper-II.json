@@ -126,7 +126,9 @@
   "needs_review": true,
   "review_notes": [
    "unusual number of language versions (3: beng,deva,en)"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-II-Q005",
@@ -162,7 +164,9 @@
   "needs_review": true,
   "review_notes": [
    "unusual number of language versions (3: beng,deva,en)"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-II-Q006",

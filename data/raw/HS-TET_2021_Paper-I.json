@@ -90,7 +90,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q004",
@@ -282,7 +284,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q010",
@@ -592,7 +596,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q020",
@@ -1491,7 +1497,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q049",
@@ -1854,7 +1862,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q059",
@@ -2214,7 +2224,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q070",
@@ -2417,7 +2429,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q076",
@@ -2456,7 +2470,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q077",
@@ -2783,7 +2799,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q087",
@@ -2855,7 +2873,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q089",

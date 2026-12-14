@@ -800,7 +800,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q026",
@@ -901,7 +903,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q029",
@@ -942,7 +946,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q030",
@@ -1105,7 +1111,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q035",
@@ -1145,7 +1153,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q036",
@@ -1185,7 +1195,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q037",
@@ -1286,7 +1298,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q040",
@@ -1325,7 +1339,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q041",
@@ -2024,7 +2040,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q063",
@@ -2196,7 +2214,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q068",
@@ -2236,7 +2256,9 @@
   "visual_types": [
    "drawing",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q069",
@@ -2313,7 +2335,9 @@
    "drawing",
    "option_images",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q071",
@@ -2604,7 +2628,9 @@
    "drawing",
    "option_images",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q079",
@@ -2690,7 +2716,9 @@
    "drawing",
    "option_images",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-Constable-2025-CWT-P2-SetA-Q081",

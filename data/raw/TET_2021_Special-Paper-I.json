@@ -291,7 +291,9 @@
   "needs_review": true,
   "review_notes": [
    "unusual number of language versions (4: beng,deva,deva,en)"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q010",
@@ -1457,7 +1459,9 @@
   ],
   "visual_types": [
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q047",
@@ -1745,7 +1749,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q056",
@@ -1817,7 +1823,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q058",
@@ -1888,7 +1896,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q060",
@@ -1934,7 +1944,9 @@
    "drawing",
    "option_images",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q061",
@@ -2695,7 +2707,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q085",
@@ -2726,7 +2740,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q086",
@@ -3165,7 +3181,9 @@
   "needs_review": false,
   "visual_types": [
    "context_drawing"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q100",
@@ -3198,7 +3216,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q101",
@@ -3231,7 +3251,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q102",
@@ -3264,7 +3286,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q103",
@@ -3297,7 +3321,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q104",
@@ -3492,7 +3518,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q110",
@@ -3532,7 +3560,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q111",
@@ -3572,7 +3602,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q112",
@@ -3667,7 +3699,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q115",
@@ -3700,7 +3734,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q116",
@@ -3733,7 +3769,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "Question text is absent; verify the label against the image and context."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q117",
@@ -3774,7 +3812,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q118",
@@ -3815,7 +3855,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q119",
@@ -3856,7 +3898,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "TET-2021-Special-Paper-I-Q120",
@@ -3896,6 +3940,8 @@
   "visual_types": [
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  }
 ]

@@ -40,7 +40,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q002",
@@ -116,7 +118,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q004",
@@ -159,7 +163,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q005",
@@ -266,7 +272,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q008",
@@ -407,7 +415,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q012",
@@ -483,7 +493,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q014",
@@ -558,7 +570,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q016",
@@ -631,7 +645,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q018",
@@ -675,7 +691,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q019",
@@ -719,7 +737,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q020",
@@ -855,7 +875,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q024",
@@ -1091,7 +1113,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q031",
@@ -1130,7 +1154,9 @@
   ],
   "visual_types": [
    "figure_gap"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q032",
@@ -1173,7 +1199,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q033",
@@ -1216,7 +1244,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q034",
@@ -1292,7 +1322,9 @@
    "parse_failed",
    "table_layout",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q036",
@@ -1336,7 +1368,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q037",
@@ -1380,7 +1414,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q038",
@@ -1424,7 +1460,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q039",
@@ -1539,7 +1577,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q042",
@@ -1614,7 +1654,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q044",
@@ -1658,7 +1700,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q045",
@@ -1735,7 +1779,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q047",
@@ -1779,7 +1825,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q048",
@@ -1823,7 +1871,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q049",
@@ -1867,7 +1917,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q050",
@@ -1942,7 +1994,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q052",
@@ -1986,7 +2040,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q053",
@@ -2030,7 +2086,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q054",
@@ -2104,7 +2162,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q056",
@@ -2148,7 +2208,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q057",
@@ -2221,7 +2283,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q059",
@@ -2265,7 +2329,9 @@
   "visual_types": [
    "figure_gap",
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q060",
@@ -2307,7 +2373,9 @@
   "visual_types": [
    "figure_gap",
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q061",
@@ -2351,7 +2419,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q062",
@@ -2394,7 +2464,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q063",
@@ -2438,7 +2510,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q064",
@@ -2515,7 +2589,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q066",
@@ -2559,7 +2635,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q067",
@@ -2603,7 +2681,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q068",
@@ -2645,7 +2725,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q069",
@@ -2689,7 +2771,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q070",
@@ -2788,7 +2872,9 @@
   ],
   "visual_types": [
    "figure_gap"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q073",
@@ -2832,7 +2918,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q074",
@@ -2876,7 +2964,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q075",
@@ -2920,7 +3010,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q076",
@@ -2964,7 +3056,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q077",
@@ -3006,7 +3100,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2025-GS-II-Q078",
@@ -3111,6 +3207,8 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  }
 ]

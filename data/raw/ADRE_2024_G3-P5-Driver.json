@@ -2052,7 +2052,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q066",
@@ -2620,7 +2622,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q084",
@@ -2661,7 +2665,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q085",
@@ -2887,7 +2893,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q092",
@@ -3672,7 +3680,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q117",
@@ -3805,7 +3815,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q121",

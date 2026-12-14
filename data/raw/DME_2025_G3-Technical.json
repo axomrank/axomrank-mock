@@ -313,7 +313,9 @@
   ],
   "visual_types": [
    "figure_gap"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-Technical-Q011",
@@ -352,7 +354,9 @@
   ],
   "visual_types": [
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges multiple questions and columns; verify the primary question in the image."
  },
  {
   "id": "DME-2025-G3-Technical-Q012",
@@ -394,7 +398,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges multiple questions and columns; verify the primary question in the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-Technical-Q013",
@@ -436,7 +442,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges multiple questions and columns; verify the primary question in the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-Technical-Q014",
@@ -476,7 +484,9 @@
   "visual_types": [
    "figure_gap",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges multiple questions and columns; verify the primary question in the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-Technical-Q015",

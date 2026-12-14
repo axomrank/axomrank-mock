@@ -132,7 +132,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q005",
@@ -272,7 +274,9 @@
    "drawing",
    "option_images",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q009",
@@ -346,7 +350,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q011",
@@ -387,7 +393,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q012",
@@ -1019,7 +1027,9 @@
    "math",
    "option_images",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q032",
@@ -1216,7 +1226,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q038",
@@ -1257,7 +1269,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q039",
@@ -1298,7 +1312,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q040",
@@ -1341,7 +1357,9 @@
   "visual_types": [
    "drawing",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q041",
@@ -1381,7 +1399,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q042",
@@ -1640,7 +1660,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q050",
@@ -1806,7 +1828,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q055",
@@ -2001,7 +2025,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q061",
@@ -2075,7 +2101,9 @@
   "visual_types": [
    "drawing",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q063",
@@ -2642,7 +2670,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q081",
@@ -3339,7 +3369,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q103",
@@ -3538,7 +3570,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q109",
@@ -3677,7 +3711,9 @@
    "drawing",
    "option_images",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q113",
@@ -3811,7 +3847,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q117",
@@ -4019,7 +4057,9 @@
   ],
   "visual_types": [
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q123",
@@ -4621,7 +4661,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q142",

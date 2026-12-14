@@ -1907,7 +1907,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G4-P1-HSLC-Q062",
@@ -1947,7 +1949,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G4-P1-HSLC-Q063",
@@ -1978,7 +1982,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "ADRE-2022-G4-P1-HSLC-Q064",
@@ -2079,7 +2085,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "ADRE-2022-G4-P1-HSLC-Q067",
@@ -2219,7 +2227,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G4-P1-HSLC-Q071",
@@ -4095,7 +4105,9 @@
    "image",
    "option_images",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G4-P1-HSLC-Q128",
@@ -4141,7 +4153,9 @@
    "image",
    "option_images",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G4-P1-HSLC-Q129",
@@ -4222,7 +4236,9 @@
   "visual_types": [
    "image",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G4-P1-HSLC-Q131",
@@ -4268,7 +4284,9 @@
    "image",
    "option_images",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G4-P1-HSLC-Q132",
@@ -4310,7 +4328,9 @@
   "visual_types": [
    "image",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G4-P1-HSLC-Q133",
@@ -4353,7 +4373,9 @@
    "image",
    "table_layout",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G4-P1-HSLC-Q134",

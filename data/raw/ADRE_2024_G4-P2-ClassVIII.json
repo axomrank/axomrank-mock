@@ -2380,7 +2380,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P2-ClassVIII-Q077",
@@ -2451,7 +2453,9 @@
   "visual_types": [
    "drawing",
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P2-ClassVIII-Q079",
@@ -2490,7 +2494,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P2-ClassVIII-Q080",
@@ -2529,7 +2535,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P2-ClassVIII-Q081",
@@ -2570,7 +2578,9 @@
    "drawing",
    "math",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P2-ClassVIII-Q082",
@@ -2764,7 +2774,9 @@
   ],
   "visual_types": [
    "math"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P2-ClassVIII-Q088",
@@ -2838,7 +2850,9 @@
   "visual_types": [
    "drawing",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P2-ClassVIII-Q090",
@@ -3531,7 +3545,9 @@
   "visual_types": [
    "drawing",
    "text_mentions_visual"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P2-ClassVIII-Q112",

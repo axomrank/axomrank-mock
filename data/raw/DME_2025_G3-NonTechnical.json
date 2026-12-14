@@ -35,7 +35,9 @@
   ],
   "visual_types": [
    "option_images"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges adjacent questions; verify the primary question in the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q002",
@@ -103,7 +105,9 @@
   ],
   "visual_types": [
    "figure_gap"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges adjacent questions; verify the primary question in the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q005",
@@ -146,7 +150,9 @@
    "figure_gap",
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q006",
@@ -221,7 +227,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q008",
@@ -294,7 +302,9 @@
   "visual_types": [
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "Mathematical notation is incomplete in OCR; verify the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q010",
@@ -337,7 +347,9 @@
    "figure_gap",
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q011",
@@ -378,7 +390,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q012",
@@ -513,7 +527,9 @@
   "visual_types": [
    "figure_gap",
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q016",
@@ -647,7 +663,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q020",
@@ -684,7 +702,9 @@
   ],
   "visual_types": [
    "figure_gap"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q021",
@@ -725,7 +745,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q022",
@@ -861,7 +883,9 @@
    "figure_gap",
    "parse_failed",
    "table_layout"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q026",
@@ -963,7 +987,9 @@
   "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "OCR merges adjacent questions; verify the primary question in the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q029",
@@ -1033,7 +1059,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q032",
@@ -1105,7 +1133,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q034",
@@ -1173,7 +1203,9 @@
   ],
   "visual_types": [
    "figure_gap"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q036",
@@ -1334,7 +1366,9 @@
   ],
   "visual_types": [
    "figure_gap"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q041",
@@ -1437,7 +1471,9 @@
   ],
   "visual_types": [
    "parse_failed"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q044",
@@ -1474,7 +1510,9 @@
   ],
   "visual_types": [
    "figure_gap"
-  ]
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges adjacent questions; verify the primary question in the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q046",
